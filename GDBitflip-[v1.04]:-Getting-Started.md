@@ -1,5 +1,4 @@
-# GDBitflip [v1.04]
-Runtime fault injection platform by Daniele Rizzieri (2021)\
+Runtime registers fault injection platform by Daniele Rizzieri (2021)\
 This platform executes N times a binary and during each execution it injects a bitflip in a random register, at a random time, then let the execution finish and observes/reports the outcomes.
 
 ## Requirements
