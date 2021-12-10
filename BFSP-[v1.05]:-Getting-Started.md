@@ -32,9 +32,12 @@ Examples:
 
 3) Type "python3 bfsp.py -h" or "python3 bfsp.py --help" for usage info:
 
->\> Usage: python3 bfsp.py -n N [options]\
+>\> Usage: python3 bfsp.py -n N -m MODE [options]\
+
 > &nbsp;&nbsp;&nbsp;required:\
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-n N,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;N = number of injections\
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-m 1/2/3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Mode selection: 1-SEU, 2-MBU, 3-ClearContent\
+
 > &nbsp;&nbsp;&nbsp;options:\
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\-s r_seed,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Set the random seed to r_seed\
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\-v, --verbose,&nbsp;&nbsp;&nbsp;To produce verbose output report\
